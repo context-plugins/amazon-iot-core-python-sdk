@@ -1,0 +1,1773 @@
+from .accept_certificate_transfer_error import (
+    AcceptCertificateTransferErrorBody,
+    accept_certificate_transfer_error_mapper,
+)
+from .add_thing_to_billing_group_error import AddThingToBillingGroupErrorBody, add_thing_to_billing_group_error_mapper
+from .add_thing_to_thing_group_error import AddThingToThingGroupErrorBody, add_thing_to_thing_group_error_mapper
+from .associate_aws_account_with_partner_account_error import (
+    AssociateAwsAccountWithPartnerAccountErrorBody,
+    associate_aws_account_with_partner_account_error_mapper,
+)
+from .associate_multicast_group_with_fuota_task2_error import (
+    AssociateMulticastGroupWithFuotaTask2ErrorBody,
+    associate_multicast_group_with_fuota_task2_error_mapper,
+)
+from .associate_multicast_group_with_fuota_task_error import (
+    AssociateMulticastGroupWithFuotaTaskErrorBody,
+    associate_multicast_group_with_fuota_task_error_mapper,
+)
+from .associate_sbom_with_package_version_error import (
+    AssociateSbomWithPackageVersionErrorBody,
+    associate_sbom_with_package_version_error_mapper,
+)
+from .associate_targets_with_job_error import AssociateTargetsWithJobErrorBody, associate_targets_with_job_error_mapper
+from .associate_wireless_device_with_fuota_task2_error import (
+    AssociateWirelessDeviceWithFuotaTask2ErrorBody,
+    associate_wireless_device_with_fuota_task2_error_mapper,
+)
+from .associate_wireless_device_with_fuota_task_error import (
+    AssociateWirelessDeviceWithFuotaTaskErrorBody,
+    associate_wireless_device_with_fuota_task_error_mapper,
+)
+from .associate_wireless_device_with_multicast_group2_error import (
+    AssociateWirelessDeviceWithMulticastGroup2ErrorBody,
+    associate_wireless_device_with_multicast_group2_error_mapper,
+)
+from .associate_wireless_device_with_multicast_group_error import (
+    AssociateWirelessDeviceWithMulticastGroupErrorBody,
+    associate_wireless_device_with_multicast_group_error_mapper,
+)
+from .associate_wireless_device_with_thing_error import (
+    AssociateWirelessDeviceWithThingErrorBody,
+    associate_wireless_device_with_thing_error_mapper,
+)
+from .associate_wireless_gateway_with_certificate_error import (
+    AssociateWirelessGatewayWithCertificateErrorBody,
+    associate_wireless_gateway_with_certificate_error_mapper,
+)
+from .associate_wireless_gateway_with_thing_error import (
+    AssociateWirelessGatewayWithThingErrorBody,
+    associate_wireless_gateway_with_thing_error_mapper,
+)
+from .attach_policy_error import AttachPolicyErrorBody, attach_policy_error_mapper
+from .attach_principal_policy_error import AttachPrincipalPolicyErrorBody, attach_principal_policy_error_mapper
+from .attach_security_profile_error import AttachSecurityProfileErrorBody, attach_security_profile_error_mapper
+from .attach_thing_principal2_error import AttachThingPrincipal2ErrorBody, attach_thing_principal2_error_mapper
+from .attach_thing_principal_error import AttachThingPrincipalErrorBody, attach_thing_principal_error_mapper
+from .cancel_audit_mitigation_actions_task_error import (
+    CancelAuditMitigationActionsTaskErrorBody,
+    cancel_audit_mitigation_actions_task_error_mapper,
+)
+from .cancel_audit_task_error import CancelAuditTaskErrorBody, cancel_audit_task_error_mapper
+from .cancel_certificate_transfer_error import (
+    CancelCertificateTransferErrorBody,
+    cancel_certificate_transfer_error_mapper,
+)
+from .cancel_detect_mitigation_actions_task_error import (
+    CancelDetectMitigationActionsTaskErrorBody,
+    cancel_detect_mitigation_actions_task_error_mapper,
+)
+from .cancel_job_error import CancelJobErrorBody, cancel_job_error_mapper
+from .cancel_job_execution_error import CancelJobExecutionErrorBody, cancel_job_execution_error_mapper
+from .cancel_multicast_group_session_error import (
+    CancelMulticastGroupSessionErrorBody,
+    cancel_multicast_group_session_error_mapper,
+)
+from .clear_default_authorizer_error import ClearDefaultAuthorizerErrorBody, clear_default_authorizer_error_mapper
+from .close_tunnel_error import CloseTunnelErrorBody, close_tunnel_error_mapper
+from .confirm_topic_rule_destination_error import (
+    ConfirmTopicRuleDestinationErrorBody,
+    confirm_topic_rule_destination_error_mapper,
+)
+from .create_audit_suppression_error import CreateAuditSuppressionErrorBody, create_audit_suppression_error_mapper
+from .create_authorizer_error import CreateAuthorizerErrorBody, create_authorizer_error_mapper
+from .create_billing_group_error import CreateBillingGroupErrorBody, create_billing_group_error_mapper
+from .create_certificate_from_csr_error import (
+    CreateCertificateFromCsrErrorBody,
+    create_certificate_from_csr_error_mapper,
+)
+from .create_certificate_provider_error import (
+    CreateCertificateProviderErrorBody,
+    create_certificate_provider_error_mapper,
+)
+from .create_command_error import CreateCommandErrorBody, create_command_error_mapper
+from .create_custom_metric_error import CreateCustomMetricErrorBody, create_custom_metric_error_mapper
+from .create_device_profile_error import CreateDeviceProfileErrorBody, create_device_profile_error_mapper
+from .create_dimension_error import CreateDimensionErrorBody, create_dimension_error_mapper
+from .create_domain_configuration_error import (
+    CreateDomainConfigurationErrorBody,
+    create_domain_configuration_error_mapper,
+)
+from .create_dynamic_thing_group_error import CreateDynamicThingGroupErrorBody, create_dynamic_thing_group_error_mapper
+from .create_fleet_metric_error import CreateFleetMetricErrorBody, create_fleet_metric_error_mapper
+from .create_fuota_task_error import CreateFuotaTaskErrorBody, create_fuota_task_error_mapper
+from .create_job_error import CreateJobErrorBody, create_job_error_mapper
+from .create_job_template_error import CreateJobTemplateErrorBody, create_job_template_error_mapper
+from .create_keys_and_certificate_error import (
+    CreateKeysAndCertificateErrorBody,
+    create_keys_and_certificate_error_mapper,
+)
+from .create_mitigation_action_error import CreateMitigationActionErrorBody, create_mitigation_action_error_mapper
+from .create_multicast_group_error import CreateMulticastGroupErrorBody, create_multicast_group_error_mapper
+from .create_network_analyzer_configuration_error import (
+    CreateNetworkAnalyzerConfigurationErrorBody,
+    create_network_analyzer_configuration_error_mapper,
+)
+from .create_ota_update_error import CreateOtaUpdateErrorBody, create_ota_update_error_mapper
+from .create_package_error import CreatePackageErrorBody, create_package_error_mapper
+from .create_package_version_error import CreatePackageVersionErrorBody, create_package_version_error_mapper
+from .create_policy_error import CreatePolicyErrorBody, create_policy_error_mapper
+from .create_policy_version2_error import CreatePolicyVersion2ErrorBody, create_policy_version2_error_mapper
+from .create_policy_version_error import CreatePolicyVersionErrorBody, create_policy_version_error_mapper
+from .create_provisioning_claim_error import CreateProvisioningClaimErrorBody, create_provisioning_claim_error_mapper
+from .create_provisioning_template_error import (
+    CreateProvisioningTemplateErrorBody,
+    create_provisioning_template_error_mapper,
+)
+from .create_provisioning_template_version2_error import (
+    CreateProvisioningTemplateVersion2ErrorBody,
+    create_provisioning_template_version2_error_mapper,
+)
+from .create_provisioning_template_version_error import (
+    CreateProvisioningTemplateVersionErrorBody,
+    create_provisioning_template_version_error_mapper,
+)
+from .create_role_alias_error import CreateRoleAliasErrorBody, create_role_alias_error_mapper
+from .create_scheduled_audit_error import CreateScheduledAuditErrorBody, create_scheduled_audit_error_mapper
+from .create_security_profile_error import CreateSecurityProfileErrorBody, create_security_profile_error_mapper
+from .create_service_profile_error import CreateServiceProfileErrorBody, create_service_profile_error_mapper
+from .create_stream_error import CreateStreamErrorBody, create_stream_error_mapper
+from .create_suite_definition_error import CreateSuiteDefinitionErrorBody, create_suite_definition_error_mapper
+from .create_thing_error import CreateThingErrorBody, create_thing_error_mapper
+from .create_thing_group_error import CreateThingGroupErrorBody, create_thing_group_error_mapper
+from .create_thing_type_error import CreateThingTypeErrorBody, create_thing_type_error_mapper
+from .create_topic_rule_destination_error import (
+    CreateTopicRuleDestinationErrorBody,
+    create_topic_rule_destination_error_mapper,
+)
+from .create_topic_rule_error import CreateTopicRuleErrorBody, create_topic_rule_error_mapper
+from .create_wireless_device_error import CreateWirelessDeviceErrorBody, create_wireless_device_error_mapper
+from .create_wireless_gateway_error import CreateWirelessGatewayErrorBody, create_wireless_gateway_error_mapper
+from .create_wireless_gateway_task_definition_error import (
+    CreateWirelessGatewayTaskDefinitionErrorBody,
+    create_wireless_gateway_task_definition_error_mapper,
+)
+from .create_wireless_gateway_task_error import (
+    CreateWirelessGatewayTaskErrorBody,
+    create_wireless_gateway_task_error_mapper,
+)
+from .delete_account_audit_configuration_error import (
+    DeleteAccountAuditConfigurationErrorBody,
+    delete_account_audit_configuration_error_mapper,
+)
+from .delete_audit_suppression_error import DeleteAuditSuppressionErrorBody, delete_audit_suppression_error_mapper
+from .delete_authorizer_error import DeleteAuthorizerErrorBody, delete_authorizer_error_mapper
+from .delete_billing_group_error import DeleteBillingGroupErrorBody, delete_billing_group_error_mapper
+from .delete_ca_certificate2_error import DeleteCaCertificate2ErrorBody, delete_ca_certificate2_error_mapper
+from .delete_ca_certificate_error import DeleteCaCertificateErrorBody, delete_ca_certificate_error_mapper
+from .delete_certificate_error import DeleteCertificateErrorBody, delete_certificate_error_mapper
+from .delete_certificate_provider_error import (
+    DeleteCertificateProviderErrorBody,
+    delete_certificate_provider_error_mapper,
+)
+from .delete_command_error import DeleteCommandErrorBody, delete_command_error_mapper
+from .delete_command_execution_error import DeleteCommandExecutionErrorBody, delete_command_execution_error_mapper
+from .delete_connection_error import DeleteConnectionErrorBody, delete_connection_error_mapper
+from .delete_custom_metric_error import DeleteCustomMetricErrorBody, delete_custom_metric_error_mapper
+from .delete_destination_error import DeleteDestinationErrorBody, delete_destination_error_mapper
+from .delete_device_profile_error import DeleteDeviceProfileErrorBody, delete_device_profile_error_mapper
+from .delete_dimension_error import DeleteDimensionErrorBody, delete_dimension_error_mapper
+from .delete_domain_configuration_error import (
+    DeleteDomainConfigurationErrorBody,
+    delete_domain_configuration_error_mapper,
+)
+from .delete_dynamic_thing_group_error import DeleteDynamicThingGroupErrorBody, delete_dynamic_thing_group_error_mapper
+from .delete_fleet_metric_error import DeleteFleetMetricErrorBody, delete_fleet_metric_error_mapper
+from .delete_fuota_task_error import DeleteFuotaTaskErrorBody, delete_fuota_task_error_mapper
+from .delete_job_error import DeleteJobErrorBody, delete_job_error_mapper
+from .delete_job_execution_error import DeleteJobExecutionErrorBody, delete_job_execution_error_mapper
+from .delete_job_template_error import DeleteJobTemplateErrorBody, delete_job_template_error_mapper
+from .delete_mitigation_action_error import DeleteMitigationActionErrorBody, delete_mitigation_action_error_mapper
+from .delete_multicast_group_error import DeleteMulticastGroupErrorBody, delete_multicast_group_error_mapper
+from .delete_network_analyzer_configuration_error import (
+    DeleteNetworkAnalyzerConfigurationErrorBody,
+    delete_network_analyzer_configuration_error_mapper,
+)
+from .delete_ota_update_error import DeleteOtaUpdateErrorBody, delete_ota_update_error_mapper
+from .delete_package_error import DeletePackageErrorBody, delete_package_error_mapper
+from .delete_package_version_error import DeletePackageVersionErrorBody, delete_package_version_error_mapper
+from .delete_policy_error import DeletePolicyErrorBody, delete_policy_error_mapper
+from .delete_policy_version2_error import DeletePolicyVersion2ErrorBody, delete_policy_version2_error_mapper
+from .delete_policy_version_error import DeletePolicyVersionErrorBody, delete_policy_version_error_mapper
+from .delete_provisioning_template_error import (
+    DeleteProvisioningTemplateErrorBody,
+    delete_provisioning_template_error_mapper,
+)
+from .delete_provisioning_template_version2_error import (
+    DeleteProvisioningTemplateVersion2ErrorBody,
+    delete_provisioning_template_version2_error_mapper,
+)
+from .delete_provisioning_template_version_error import (
+    DeleteProvisioningTemplateVersionErrorBody,
+    delete_provisioning_template_version_error_mapper,
+)
+from .delete_queued_messages_error import DeleteQueuedMessagesErrorBody, delete_queued_messages_error_mapper
+from .delete_registration_code_error import DeleteRegistrationCodeErrorBody, delete_registration_code_error_mapper
+from .delete_role_alias_error import DeleteRoleAliasErrorBody, delete_role_alias_error_mapper
+from .delete_scheduled_audit_error import DeleteScheduledAuditErrorBody, delete_scheduled_audit_error_mapper
+from .delete_security_profile_error import DeleteSecurityProfileErrorBody, delete_security_profile_error_mapper
+from .delete_service_profile_error import DeleteServiceProfileErrorBody, delete_service_profile_error_mapper
+from .delete_stream_error import DeleteStreamErrorBody, delete_stream_error_mapper
+from .delete_suite_definition_error import DeleteSuiteDefinitionErrorBody, delete_suite_definition_error_mapper
+from .delete_thing_error import DeleteThingErrorBody, delete_thing_error_mapper
+from .delete_thing_group_error import DeleteThingGroupErrorBody, delete_thing_group_error_mapper
+from .delete_thing_shadow_error import DeleteThingShadowErrorBody, delete_thing_shadow_error_mapper
+from .delete_thing_type_error import DeleteThingTypeErrorBody, delete_thing_type_error_mapper
+from .delete_topic_rule_destination_error import (
+    DeleteTopicRuleDestinationErrorBody,
+    delete_topic_rule_destination_error_mapper,
+)
+from .delete_topic_rule_error import DeleteTopicRuleErrorBody, delete_topic_rule_error_mapper
+from .delete_v2_logging_level2_error import DeleteV2LoggingLevel2ErrorBody, delete_v2_logging_level2_error_mapper
+from .delete_v2_logging_level_error import DeleteV2LoggingLevelErrorBody, delete_v2_logging_level_error_mapper
+from .delete_wireless_device_error import DeleteWirelessDeviceErrorBody, delete_wireless_device_error_mapper
+from .delete_wireless_device_import_task_error import (
+    DeleteWirelessDeviceImportTaskErrorBody,
+    delete_wireless_device_import_task_error_mapper,
+)
+from .delete_wireless_gateway_error import DeleteWirelessGatewayErrorBody, delete_wireless_gateway_error_mapper
+from .delete_wireless_gateway_task_definition_error import (
+    DeleteWirelessGatewayTaskDefinitionErrorBody,
+    delete_wireless_gateway_task_definition_error_mapper,
+)
+from .delete_wireless_gateway_task_error import (
+    DeleteWirelessGatewayTaskErrorBody,
+    delete_wireless_gateway_task_error_mapper,
+)
+from .deprecate_thing_type_error import DeprecateThingTypeErrorBody, deprecate_thing_type_error_mapper
+from .deregister_wireless_device_error import DeregisterWirelessDeviceErrorBody, deregister_wireless_device_error_mapper
+from .describe_account_audit_configuration_error import (
+    DescribeAccountAuditConfigurationErrorBody,
+    describe_account_audit_configuration_error_mapper,
+)
+from .describe_audit_finding_error import DescribeAuditFindingErrorBody, describe_audit_finding_error_mapper
+from .describe_audit_mitigation_actions_task_error import (
+    DescribeAuditMitigationActionsTaskErrorBody,
+    describe_audit_mitigation_actions_task_error_mapper,
+)
+from .describe_audit_suppression_error import DescribeAuditSuppressionErrorBody, describe_audit_suppression_error_mapper
+from .describe_audit_task_error import DescribeAuditTaskErrorBody, describe_audit_task_error_mapper
+from .describe_authorizer_error import DescribeAuthorizerErrorBody, describe_authorizer_error_mapper
+from .describe_billing_group_error import DescribeBillingGroupErrorBody, describe_billing_group_error_mapper
+from .describe_ca_certificate2_error import DescribeCaCertificate2ErrorBody, describe_ca_certificate2_error_mapper
+from .describe_ca_certificate_error import DescribeCaCertificateErrorBody, describe_ca_certificate_error_mapper
+from .describe_certificate_error import DescribeCertificateErrorBody, describe_certificate_error_mapper
+from .describe_certificate_provider_error import (
+    DescribeCertificateProviderErrorBody,
+    describe_certificate_provider_error_mapper,
+)
+from .describe_custom_metric_error import DescribeCustomMetricErrorBody, describe_custom_metric_error_mapper
+from .describe_default_authorizer_error import (
+    DescribeDefaultAuthorizerErrorBody,
+    describe_default_authorizer_error_mapper,
+)
+from .describe_detect_mitigation_actions_task_error import (
+    DescribeDetectMitigationActionsTaskErrorBody,
+    describe_detect_mitigation_actions_task_error_mapper,
+)
+from .describe_dimension_error import DescribeDimensionErrorBody, describe_dimension_error_mapper
+from .describe_domain_configuration_error import (
+    DescribeDomainConfigurationErrorBody,
+    describe_domain_configuration_error_mapper,
+)
+from .describe_encryption_configuration_error import (
+    DescribeEncryptionConfigurationErrorBody,
+    describe_encryption_configuration_error_mapper,
+)
+from .describe_endpoint_error import DescribeEndpointErrorBody, describe_endpoint_error_mapper
+from .describe_event_configurations_error import (
+    DescribeEventConfigurationsErrorBody,
+    describe_event_configurations_error_mapper,
+)
+from .describe_fleet_metric_error import DescribeFleetMetricErrorBody, describe_fleet_metric_error_mapper
+from .describe_index_error import DescribeIndexErrorBody, describe_index_error_mapper
+from .describe_job_error import DescribeJobErrorBody, describe_job_error_mapper
+from .describe_job_execution2_error import DescribeJobExecution2ErrorBody, describe_job_execution2_error_mapper
+from .describe_job_execution_error import DescribeJobExecutionErrorBody, describe_job_execution_error_mapper
+from .describe_job_template_error import DescribeJobTemplateErrorBody, describe_job_template_error_mapper
+from .describe_managed_job_template_error import (
+    DescribeManagedJobTemplateErrorBody,
+    describe_managed_job_template_error_mapper,
+)
+from .describe_mitigation_action_error import DescribeMitigationActionErrorBody, describe_mitigation_action_error_mapper
+from .describe_provisioning_template_error import (
+    DescribeProvisioningTemplateErrorBody,
+    describe_provisioning_template_error_mapper,
+)
+from .describe_provisioning_template_version2_error import (
+    DescribeProvisioningTemplateVersion2ErrorBody,
+    describe_provisioning_template_version2_error_mapper,
+)
+from .describe_provisioning_template_version_error import (
+    DescribeProvisioningTemplateVersionErrorBody,
+    describe_provisioning_template_version_error_mapper,
+)
+from .describe_role_alias_error import DescribeRoleAliasErrorBody, describe_role_alias_error_mapper
+from .describe_scheduled_audit_error import DescribeScheduledAuditErrorBody, describe_scheduled_audit_error_mapper
+from .describe_security_profile_error import DescribeSecurityProfileErrorBody, describe_security_profile_error_mapper
+from .describe_stream_error import DescribeStreamErrorBody, describe_stream_error_mapper
+from .describe_thing_error import DescribeThingErrorBody, describe_thing_error_mapper
+from .describe_thing_group_error import DescribeThingGroupErrorBody, describe_thing_group_error_mapper
+from .describe_thing_registration_task_error import (
+    DescribeThingRegistrationTaskErrorBody,
+    describe_thing_registration_task_error_mapper,
+)
+from .describe_thing_type_error import DescribeThingTypeErrorBody, describe_thing_type_error_mapper
+from .describe_tunnel_error import DescribeTunnelErrorBody, describe_tunnel_error_mapper
+from .detach_policy_error import DetachPolicyErrorBody, detach_policy_error_mapper
+from .detach_principal_policy_error import DetachPrincipalPolicyErrorBody, detach_principal_policy_error_mapper
+from .detach_security_profile_error import DetachSecurityProfileErrorBody, detach_security_profile_error_mapper
+from .detach_thing_principal2_error import DetachThingPrincipal2ErrorBody, detach_thing_principal2_error_mapper
+from .detach_thing_principal_error import DetachThingPrincipalErrorBody, detach_thing_principal_error_mapper
+from .disable_topic_rule_error import DisableTopicRuleErrorBody, disable_topic_rule_error_mapper
+from .disassociate_aws_account_from_partner_account_error import (
+    DisassociateAwsAccountFromPartnerAccountErrorBody,
+    disassociate_aws_account_from_partner_account_error_mapper,
+)
+from .disassociate_multicast_group_from_fuota_task_error import (
+    DisassociateMulticastGroupFromFuotaTaskErrorBody,
+    disassociate_multicast_group_from_fuota_task_error_mapper,
+)
+from .disassociate_sbom_from_package_version_error import (
+    DisassociateSbomFromPackageVersionErrorBody,
+    disassociate_sbom_from_package_version_error_mapper,
+)
+from .disassociate_wireless_device_from_fuota_task_error import (
+    DisassociateWirelessDeviceFromFuotaTaskErrorBody,
+    disassociate_wireless_device_from_fuota_task_error_mapper,
+)
+from .disassociate_wireless_device_from_multicast_group_error import (
+    DisassociateWirelessDeviceFromMulticastGroupErrorBody,
+    disassociate_wireless_device_from_multicast_group_error_mapper,
+)
+from .disassociate_wireless_device_from_thing_error import (
+    DisassociateWirelessDeviceFromThingErrorBody,
+    disassociate_wireless_device_from_thing_error_mapper,
+)
+from .disassociate_wireless_gateway_from_certificate_error import (
+    DisassociateWirelessGatewayFromCertificateErrorBody,
+    disassociate_wireless_gateway_from_certificate_error_mapper,
+)
+from .disassociate_wireless_gateway_from_thing_error import (
+    DisassociateWirelessGatewayFromThingErrorBody,
+    disassociate_wireless_gateway_from_thing_error_mapper,
+)
+from .enable_topic_rule_error import EnableTopicRuleErrorBody, enable_topic_rule_error_mapper
+from .get_behavior_model_training_summaries_error import (
+    GetBehaviorModelTrainingSummariesErrorBody,
+    get_behavior_model_training_summaries_error_mapper,
+)
+from .get_buckets_aggregation_error import GetBucketsAggregationErrorBody, get_buckets_aggregation_error_mapper
+from .get_cardinality_error import GetCardinalityErrorBody, get_cardinality_error_mapper
+from .get_command_error import GetCommandErrorBody, get_command_error_mapper
+from .get_command_execution_error import GetCommandExecutionErrorBody, get_command_execution_error_mapper
+from .get_connection_error import GetConnectionErrorBody, get_connection_error_mapper
+from .get_destination_error import GetDestinationErrorBody, get_destination_error_mapper
+from .get_device_profile_error import GetDeviceProfileErrorBody, get_device_profile_error_mapper
+from .get_effective_policies_error import GetEffectivePoliciesErrorBody, get_effective_policies_error_mapper
+from .get_event_configuration_by_resource_types_error import (
+    GetEventConfigurationByResourceTypesErrorBody,
+    get_event_configuration_by_resource_types_error_mapper,
+)
+from .get_fuota_task_error import GetFuotaTaskErrorBody, get_fuota_task_error_mapper
+from .get_indexing_configuration_error import GetIndexingConfigurationErrorBody, get_indexing_configuration_error_mapper
+from .get_job_document_error import GetJobDocumentErrorBody, get_job_document_error_mapper
+from .get_log_levels_by_resource_types_error import (
+    GetLogLevelsByResourceTypesErrorBody,
+    get_log_levels_by_resource_types_error_mapper,
+)
+from .get_logging_options_error import GetLoggingOptionsErrorBody, get_logging_options_error_mapper
+from .get_metric_configuration_error import GetMetricConfigurationErrorBody, get_metric_configuration_error_mapper
+from .get_metrics_error import GetMetricsErrorBody, get_metrics_error_mapper
+from .get_multicast_group_error import GetMulticastGroupErrorBody, get_multicast_group_error_mapper
+from .get_multicast_group_session_error import (
+    GetMulticastGroupSessionErrorBody,
+    get_multicast_group_session_error_mapper,
+)
+from .get_network_analyzer_configuration_error import (
+    GetNetworkAnalyzerConfigurationErrorBody,
+    get_network_analyzer_configuration_error_mapper,
+)
+from .get_ota_update_error import GetOtaUpdateErrorBody, get_ota_update_error_mapper
+from .get_package_configuration_error import GetPackageConfigurationErrorBody, get_package_configuration_error_mapper
+from .get_package_error import GetPackageErrorBody, get_package_error_mapper
+from .get_package_version_error import GetPackageVersionErrorBody, get_package_version_error_mapper
+from .get_partner_account_error import GetPartnerAccountErrorBody, get_partner_account_error_mapper
+from .get_percentiles_error import GetPercentilesErrorBody, get_percentiles_error_mapper
+from .get_policy_error import GetPolicyErrorBody, get_policy_error_mapper
+from .get_policy_version2_error import GetPolicyVersion2ErrorBody, get_policy_version2_error_mapper
+from .get_policy_version_error import GetPolicyVersionErrorBody, get_policy_version_error_mapper
+from .get_position_configuration_error import GetPositionConfigurationErrorBody, get_position_configuration_error_mapper
+from .get_position_error import GetPositionErrorBody, get_position_error_mapper
+from .get_position_estimate_error import GetPositionEstimateErrorBody, get_position_estimate_error_mapper
+from .get_registration_code_error import GetRegistrationCodeErrorBody, get_registration_code_error_mapper
+from .get_resource_event_configuration_error import (
+    GetResourceEventConfigurationErrorBody,
+    get_resource_event_configuration_error_mapper,
+)
+from .get_resource_log_level_error import GetResourceLogLevelErrorBody, get_resource_log_level_error_mapper
+from .get_resource_position_error import GetResourcePositionErrorBody, get_resource_position_error_mapper
+from .get_retained_message_error import GetRetainedMessageErrorBody, get_retained_message_error_mapper
+from .get_service_endpoint_error import GetServiceEndpointErrorBody, get_service_endpoint_error_mapper
+from .get_service_profile_error import GetServiceProfileErrorBody, get_service_profile_error_mapper
+from .get_statistics_error import GetStatisticsErrorBody, get_statistics_error_mapper
+from .get_suite_definition_error import GetSuiteDefinitionErrorBody, get_suite_definition_error_mapper
+from .get_suite_run_error import GetSuiteRunErrorBody, get_suite_run_error_mapper
+from .get_suite_run_report_error import GetSuiteRunReportErrorBody, get_suite_run_report_error_mapper
+from .get_thing_connectivity_data_error import (
+    GetThingConnectivityDataErrorBody,
+    get_thing_connectivity_data_error_mapper,
+)
+from .get_thing_shadow_error import GetThingShadowErrorBody, get_thing_shadow_error_mapper
+from .get_topic_rule_destination_error import GetTopicRuleDestinationErrorBody, get_topic_rule_destination_error_mapper
+from .get_topic_rule_error import GetTopicRuleErrorBody, get_topic_rule_error_mapper
+from .get_v2_logging_options2_error import GetV2LoggingOptions2ErrorBody, get_v2_logging_options2_error_mapper
+from .get_v2_logging_options_error import GetV2LoggingOptionsErrorBody, get_v2_logging_options_error_mapper
+from .get_wireless_device_error import GetWirelessDeviceErrorBody, get_wireless_device_error_mapper
+from .get_wireless_device_import_task_error import (
+    GetWirelessDeviceImportTaskErrorBody,
+    get_wireless_device_import_task_error_mapper,
+)
+from .get_wireless_device_statistics_error import (
+    GetWirelessDeviceStatisticsErrorBody,
+    get_wireless_device_statistics_error_mapper,
+)
+from .get_wireless_gateway_certificate_error import (
+    GetWirelessGatewayCertificateErrorBody,
+    get_wireless_gateway_certificate_error_mapper,
+)
+from .get_wireless_gateway_error import GetWirelessGatewayErrorBody, get_wireless_gateway_error_mapper
+from .get_wireless_gateway_firmware_information_error import (
+    GetWirelessGatewayFirmwareInformationErrorBody,
+    get_wireless_gateway_firmware_information_error_mapper,
+)
+from .get_wireless_gateway_statistics_error import (
+    GetWirelessGatewayStatisticsErrorBody,
+    get_wireless_gateway_statistics_error_mapper,
+)
+from .get_wireless_gateway_task_definition_error import (
+    GetWirelessGatewayTaskDefinitionErrorBody,
+    get_wireless_gateway_task_definition_error_mapper,
+)
+from .get_wireless_gateway_task_error import GetWirelessGatewayTaskErrorBody, get_wireless_gateway_task_error_mapper
+from .list_active_violations_error import ListActiveViolationsErrorBody, list_active_violations_error_mapper
+from .list_attached_policies_error import ListAttachedPoliciesErrorBody, list_attached_policies_error_mapper
+from .list_audit_findings_error import ListAuditFindingsErrorBody, list_audit_findings_error_mapper
+from .list_audit_mitigation_actions_executions_error import (
+    ListAuditMitigationActionsExecutionsErrorBody,
+    list_audit_mitigation_actions_executions_error_mapper,
+)
+from .list_audit_mitigation_actions_tasks_error import (
+    ListAuditMitigationActionsTasksErrorBody,
+    list_audit_mitigation_actions_tasks_error_mapper,
+)
+from .list_audit_suppressions_error import ListAuditSuppressionsErrorBody, list_audit_suppressions_error_mapper
+from .list_audit_tasks_error import ListAuditTasksErrorBody, list_audit_tasks_error_mapper
+from .list_authorizers2_error import ListAuthorizers2ErrorBody, list_authorizers2_error_mapper
+from .list_authorizers_error import ListAuthorizersErrorBody, list_authorizers_error_mapper
+from .list_billing_groups_error import ListBillingGroupsErrorBody, list_billing_groups_error_mapper
+from .list_ca_certificates_error import ListCaCertificatesErrorBody, list_ca_certificates_error_mapper
+from .list_certificate_providers_error import ListCertificateProvidersErrorBody, list_certificate_providers_error_mapper
+from .list_certificates_by_ca_error import ListCertificatesByCaErrorBody, list_certificates_by_ca_error_mapper
+from .list_certificates_error import ListCertificatesErrorBody, list_certificates_error_mapper
+from .list_command_executions_error import ListCommandExecutionsErrorBody, list_command_executions_error_mapper
+from .list_commands_error import ListCommandsErrorBody, list_commands_error_mapper
+from .list_custom_metrics2_error import ListCustomMetrics2ErrorBody, list_custom_metrics2_error_mapper
+from .list_custom_metrics_error import ListCustomMetricsErrorBody, list_custom_metrics_error_mapper
+from .list_detect_mitigation_actions_executions_error import (
+    ListDetectMitigationActionsExecutionsErrorBody,
+    list_detect_mitigation_actions_executions_error_mapper,
+)
+from .list_detect_mitigation_actions_tasks_error import (
+    ListDetectMitigationActionsTasksErrorBody,
+    list_detect_mitigation_actions_tasks_error_mapper,
+)
+from .list_device_profiles_error import ListDeviceProfilesErrorBody, list_device_profiles_error_mapper
+from .list_devices_for_wireless_device_import_task_error import (
+    ListDevicesForWirelessDeviceImportTaskErrorBody,
+    list_devices_for_wireless_device_import_task_error_mapper,
+)
+from .list_dimensions_error import ListDimensionsErrorBody, list_dimensions_error_mapper
+from .list_domain_configurations_error import ListDomainConfigurationsErrorBody, list_domain_configurations_error_mapper
+from .list_fleet_metrics2_error import ListFleetMetrics2ErrorBody, list_fleet_metrics2_error_mapper
+from .list_fleet_metrics_error import ListFleetMetricsErrorBody, list_fleet_metrics_error_mapper
+from .list_fuota_tasks_error import ListFuotaTasksErrorBody, list_fuota_tasks_error_mapper
+from .list_indices_error import ListIndicesErrorBody, list_indices_error_mapper
+from .list_job_executions_for_job2_error import (
+    ListJobExecutionsForJob2ErrorBody,
+    list_job_executions_for_job2_error_mapper,
+)
+from .list_job_executions_for_job_error import (
+    ListJobExecutionsForJobErrorBody,
+    list_job_executions_for_job_error_mapper,
+)
+from .list_job_executions_for_thing2_error import (
+    ListJobExecutionsForThing2ErrorBody,
+    list_job_executions_for_thing2_error_mapper,
+)
+from .list_job_executions_for_thing_error import (
+    ListJobExecutionsForThingErrorBody,
+    list_job_executions_for_thing_error_mapper,
+)
+from .list_job_templates_error import ListJobTemplatesErrorBody, list_job_templates_error_mapper
+from .list_jobs_error import ListJobsErrorBody, list_jobs_error_mapper
+from .list_managed_job_templates_error import ListManagedJobTemplatesErrorBody, list_managed_job_templates_error_mapper
+from .list_metric_values_error import ListMetricValuesErrorBody, list_metric_values_error_mapper
+from .list_mitigation_actions_error import ListMitigationActionsErrorBody, list_mitigation_actions_error_mapper
+from .list_multicast_groups_by_fuota_task_error import (
+    ListMulticastGroupsByFuotaTaskErrorBody,
+    list_multicast_groups_by_fuota_task_error_mapper,
+)
+from .list_multicast_groups_error import ListMulticastGroupsErrorBody, list_multicast_groups_error_mapper
+from .list_named_shadows_for_thing_error import (
+    ListNamedShadowsForThingErrorBody,
+    list_named_shadows_for_thing_error_mapper,
+)
+from .list_network_analyzer_configurations_error import (
+    ListNetworkAnalyzerConfigurationsErrorBody,
+    list_network_analyzer_configurations_error_mapper,
+)
+from .list_ota_updates_error import ListOtaUpdatesErrorBody, list_ota_updates_error_mapper
+from .list_outgoing_certificates_error import ListOutgoingCertificatesErrorBody, list_outgoing_certificates_error_mapper
+from .list_package_versions_error import ListPackageVersionsErrorBody, list_package_versions_error_mapper
+from .list_packages_error import ListPackagesErrorBody, list_packages_error_mapper
+from .list_partner_accounts_error import ListPartnerAccountsErrorBody, list_partner_accounts_error_mapper
+from .list_policies_error import ListPoliciesErrorBody, list_policies_error_mapper
+from .list_policy_principals_error import ListPolicyPrincipalsErrorBody, list_policy_principals_error_mapper
+from .list_policy_versions2_error import ListPolicyVersions2ErrorBody, list_policy_versions2_error_mapper
+from .list_policy_versions_error import ListPolicyVersionsErrorBody, list_policy_versions_error_mapper
+from .list_position_configurations_error import (
+    ListPositionConfigurationsErrorBody,
+    list_position_configurations_error_mapper,
+)
+from .list_principal_policies_error import ListPrincipalPoliciesErrorBody, list_principal_policies_error_mapper
+from .list_principal_things_error import ListPrincipalThingsErrorBody, list_principal_things_error_mapper
+from .list_principal_things_v2_error import ListPrincipalThingsV2ErrorBody, list_principal_things_v2_error_mapper
+from .list_provisioning_template_versions2_error import (
+    ListProvisioningTemplateVersions2ErrorBody,
+    list_provisioning_template_versions2_error_mapper,
+)
+from .list_provisioning_template_versions_error import (
+    ListProvisioningTemplateVersionsErrorBody,
+    list_provisioning_template_versions_error_mapper,
+)
+from .list_provisioning_templates_error import (
+    ListProvisioningTemplatesErrorBody,
+    list_provisioning_templates_error_mapper,
+)
+from .list_queued_messages_error import ListQueuedMessagesErrorBody, list_queued_messages_error_mapper
+from .list_related_resources_for_audit_finding_error import (
+    ListRelatedResourcesForAuditFindingErrorBody,
+    list_related_resources_for_audit_finding_error_mapper,
+)
+from .list_retained_messages_error import ListRetainedMessagesErrorBody, list_retained_messages_error_mapper
+from .list_role_aliases_error import ListRoleAliasesErrorBody, list_role_aliases_error_mapper
+from .list_sbom_validation_results_error import (
+    ListSbomValidationResultsErrorBody,
+    list_sbom_validation_results_error_mapper,
+)
+from .list_scheduled_audits_error import ListScheduledAuditsErrorBody, list_scheduled_audits_error_mapper
+from .list_security_profiles_error import ListSecurityProfilesErrorBody, list_security_profiles_error_mapper
+from .list_security_profiles_for_target_error import (
+    ListSecurityProfilesForTargetErrorBody,
+    list_security_profiles_for_target_error_mapper,
+)
+from .list_service_profiles_error import ListServiceProfilesErrorBody, list_service_profiles_error_mapper
+from .list_streams_error import ListStreamsErrorBody, list_streams_error_mapper
+from .list_subscriptions_error import ListSubscriptionsErrorBody, list_subscriptions_error_mapper
+from .list_suite_definitions_error import ListSuiteDefinitionsErrorBody, list_suite_definitions_error_mapper
+from .list_suite_runs_error import ListSuiteRunsErrorBody, list_suite_runs_error_mapper
+from .list_tags_for_resource_aws_io_t_tags_api_error import (
+    ListTagsForResourceAwsIoTTagsApiErrorBody,
+    list_tags_for_resource_aws_io_t_tags_api_error_mapper,
+)
+from .list_tags_for_resource_aws_io_t_tags_api_post_error import (
+    ListTagsForResourceAwsIoTTagsApiPostErrorBody,
+    list_tags_for_resource_aws_io_t_tags_api_post_error_mapper,
+)
+from .list_tags_for_resource_error import ListTagsForResourceErrorBody, list_tags_for_resource_error_mapper
+from .list_targets_for_policy_error import ListTargetsForPolicyErrorBody, list_targets_for_policy_error_mapper
+from .list_targets_for_security_profile_error import (
+    ListTargetsForSecurityProfileErrorBody,
+    list_targets_for_security_profile_error_mapper,
+)
+from .list_thing_groups_error import ListThingGroupsErrorBody, list_thing_groups_error_mapper
+from .list_thing_groups_for_thing2_error import (
+    ListThingGroupsForThing2ErrorBody,
+    list_thing_groups_for_thing2_error_mapper,
+)
+from .list_thing_groups_for_thing_error import (
+    ListThingGroupsForThingErrorBody,
+    list_thing_groups_for_thing_error_mapper,
+)
+from .list_thing_principals2_error import ListThingPrincipals2ErrorBody, list_thing_principals2_error_mapper
+from .list_thing_principals_error import ListThingPrincipalsErrorBody, list_thing_principals_error_mapper
+from .list_thing_principals_v2_error import ListThingPrincipalsV2ErrorBody, list_thing_principals_v2_error_mapper
+from .list_thing_registration_task_reports_error import (
+    ListThingRegistrationTaskReportsErrorBody,
+    list_thing_registration_task_reports_error_mapper,
+)
+from .list_thing_registration_tasks_error import (
+    ListThingRegistrationTasksErrorBody,
+    list_thing_registration_tasks_error_mapper,
+)
+from .list_thing_types_error import ListThingTypesErrorBody, list_thing_types_error_mapper
+from .list_things_error import ListThingsErrorBody, list_things_error_mapper
+from .list_things_in_billing_group2_error import (
+    ListThingsInBillingGroup2ErrorBody,
+    list_things_in_billing_group2_error_mapper,
+)
+from .list_things_in_billing_group_error import (
+    ListThingsInBillingGroupErrorBody,
+    list_things_in_billing_group_error_mapper,
+)
+from .list_things_in_thing_group2_error import (
+    ListThingsInThingGroup2ErrorBody,
+    list_things_in_thing_group2_error_mapper,
+)
+from .list_things_in_thing_group_error import ListThingsInThingGroupErrorBody, list_things_in_thing_group_error_mapper
+from .list_topic_rule_destinations_error import (
+    ListTopicRuleDestinationsErrorBody,
+    list_topic_rule_destinations_error_mapper,
+)
+from .list_topic_rules_error import ListTopicRulesErrorBody, list_topic_rules_error_mapper
+from .list_v2_logging_levels2_error import ListV2LoggingLevels2ErrorBody, list_v2_logging_levels2_error_mapper
+from .list_v2_logging_levels_error import ListV2LoggingLevelsErrorBody, list_v2_logging_levels_error_mapper
+from .list_violation_events_error import ListViolationEventsErrorBody, list_violation_events_error_mapper
+from .list_wireless_device_import_tasks2_error import (
+    ListWirelessDeviceImportTasks2ErrorBody,
+    list_wireless_device_import_tasks2_error_mapper,
+)
+from .list_wireless_device_import_tasks_error import (
+    ListWirelessDeviceImportTasksErrorBody,
+    list_wireless_device_import_tasks_error_mapper,
+)
+from .list_wireless_devices_error import ListWirelessDevicesErrorBody, list_wireless_devices_error_mapper
+from .list_wireless_gateway_task_definitions_error import (
+    ListWirelessGatewayTaskDefinitionsErrorBody,
+    list_wireless_gateway_task_definitions_error_mapper,
+)
+from .list_wireless_gateways_error import ListWirelessGatewaysErrorBody, list_wireless_gateways_error_mapper
+from .open_tunnel_error import OpenTunnelErrorBody, open_tunnel_error_mapper
+from .publish_error import PublishErrorBody, publish_error_mapper
+from .put_position_configuration_error import PutPositionConfigurationErrorBody, put_position_configuration_error_mapper
+from .put_resource_log_level_error import PutResourceLogLevelErrorBody, put_resource_log_level_error_mapper
+from .put_verification_state_on_violation_error import (
+    PutVerificationStateOnViolationErrorBody,
+    put_verification_state_on_violation_error_mapper,
+)
+from .register_ca_certificate2_error import RegisterCaCertificate2ErrorBody, register_ca_certificate2_error_mapper
+from .register_ca_certificate_error import RegisterCaCertificateErrorBody, register_ca_certificate_error_mapper
+from .register_certificate2_error import RegisterCertificate2ErrorBody, register_certificate2_error_mapper
+from .register_certificate_error import RegisterCertificateErrorBody, register_certificate_error_mapper
+from .register_certificate_without_ca2_error import (
+    RegisterCertificateWithoutCa2ErrorBody,
+    register_certificate_without_ca2_error_mapper,
+)
+from .register_certificate_without_ca_error import (
+    RegisterCertificateWithoutCaErrorBody,
+    register_certificate_without_ca_error_mapper,
+)
+from .register_thing_error import RegisterThingErrorBody, register_thing_error_mapper
+from .reject_certificate_transfer_error import (
+    RejectCertificateTransferErrorBody,
+    reject_certificate_transfer_error_mapper,
+)
+from .remove_thing_from_billing_group_error import (
+    RemoveThingFromBillingGroupErrorBody,
+    remove_thing_from_billing_group_error_mapper,
+)
+from .remove_thing_from_thing_group_error import (
+    RemoveThingFromThingGroupErrorBody,
+    remove_thing_from_thing_group_error_mapper,
+)
+from .replace_topic_rule_error import ReplaceTopicRuleErrorBody, replace_topic_rule_error_mapper
+from .reset_all_resource_log_levels_error import (
+    ResetAllResourceLogLevelsErrorBody,
+    reset_all_resource_log_levels_error_mapper,
+)
+from .reset_resource_log_level_error import ResetResourceLogLevelErrorBody, reset_resource_log_level_error_mapper
+from .rotate_tunnel_access_token_error import RotateTunnelAccessTokenErrorBody, rotate_tunnel_access_token_error_mapper
+from .search_index_error import SearchIndexErrorBody, search_index_error_mapper
+from .send_data_to_multicast_group_error import (
+    SendDataToMulticastGroupErrorBody,
+    send_data_to_multicast_group_error_mapper,
+)
+from .send_data_to_wireless_device_error import (
+    SendDataToWirelessDeviceErrorBody,
+    send_data_to_wireless_device_error_mapper,
+)
+from .send_direct_message_error import SendDirectMessageErrorBody, send_direct_message_error_mapper
+from .set_default_authorizer_error import SetDefaultAuthorizerErrorBody, set_default_authorizer_error_mapper
+from .set_default_policy_version2_error import (
+    SetDefaultPolicyVersion2ErrorBody,
+    set_default_policy_version2_error_mapper,
+)
+from .set_default_policy_version_error import SetDefaultPolicyVersionErrorBody, set_default_policy_version_error_mapper
+from .set_logging_options_error import SetLoggingOptionsErrorBody, set_logging_options_error_mapper
+from .set_v2_logging_level2_error import SetV2LoggingLevel2ErrorBody, set_v2_logging_level2_error_mapper
+from .set_v2_logging_level_error import SetV2LoggingLevelErrorBody, set_v2_logging_level_error_mapper
+from .set_v2_logging_options2_error import SetV2LoggingOptions2ErrorBody, set_v2_logging_options2_error_mapper
+from .set_v2_logging_options_error import SetV2LoggingOptionsErrorBody, set_v2_logging_options_error_mapper
+from .start_audit_mitigation_actions_task_error import (
+    StartAuditMitigationActionsTaskErrorBody,
+    start_audit_mitigation_actions_task_error_mapper,
+)
+from .start_bulk_associate_wireless_device_with_multicast_group_error import (
+    StartBulkAssociateWirelessDeviceWithMulticastGroupErrorBody,
+    start_bulk_associate_wireless_device_with_multicast_group_error_mapper,
+)
+from .start_bulk_disassociate_wireless_device_from_multicast_group_error import (
+    StartBulkDisassociateWirelessDeviceFromMulticastGroupErrorBody,
+    start_bulk_disassociate_wireless_device_from_multicast_group_error_mapper,
+)
+from .start_detect_mitigation_actions_task_error import (
+    StartDetectMitigationActionsTaskErrorBody,
+    start_detect_mitigation_actions_task_error_mapper,
+)
+from .start_fuota_task_error import StartFuotaTaskErrorBody, start_fuota_task_error_mapper
+from .start_multicast_group_session_error import (
+    StartMulticastGroupSessionErrorBody,
+    start_multicast_group_session_error_mapper,
+)
+from .start_next_pending_job_execution_error import (
+    StartNextPendingJobExecutionErrorBody,
+    start_next_pending_job_execution_error_mapper,
+)
+from .start_on_demand_audit_task_error import StartOnDemandAuditTaskErrorBody, start_on_demand_audit_task_error_mapper
+from .start_single_wireless_device_import_task_error import (
+    StartSingleWirelessDeviceImportTaskErrorBody,
+    start_single_wireless_device_import_task_error_mapper,
+)
+from .start_suite_run_error import StartSuiteRunErrorBody, start_suite_run_error_mapper
+from .start_thing_registration_task_error import (
+    StartThingRegistrationTaskErrorBody,
+    start_thing_registration_task_error_mapper,
+)
+from .start_wireless_device_import_task_error import (
+    StartWirelessDeviceImportTaskErrorBody,
+    start_wireless_device_import_task_error_mapper,
+)
+from .stop_suite_run_error import StopSuiteRunErrorBody, stop_suite_run_error_mapper
+from .stop_thing_registration_task_error import (
+    StopThingRegistrationTaskErrorBody,
+    stop_thing_registration_task_error_mapper,
+)
+from .tag_resource_aws_io_t_tags_api_error import (
+    TagResourceAwsIoTTagsApiErrorBody,
+    tag_resource_aws_io_t_tags_api_error_mapper,
+)
+from .tag_resource_error import TagResourceErrorBody, tag_resource_error_mapper
+from .test_authorization_error import TestAuthorizationErrorBody, test_authorization_error_mapper
+from .test_invoke_authorizer_error import TestInvokeAuthorizerErrorBody, test_invoke_authorizer_error_mapper
+from .test_wireless_device_error import TestWirelessDeviceErrorBody, test_wireless_device_error_mapper
+from .transfer_certificate_error import TransferCertificateErrorBody, transfer_certificate_error_mapper
+from .untag_resource1_error import UntagResource1ErrorBody, untag_resource1_error_mapper
+from .untag_resource2_error import UntagResource2ErrorBody, untag_resource2_error_mapper
+from .untag_resource_error import UntagResourceErrorBody, untag_resource_error_mapper
+from .update_account_audit_configuration_error import (
+    UpdateAccountAuditConfigurationErrorBody,
+    update_account_audit_configuration_error_mapper,
+)
+from .update_audit_suppression_error import UpdateAuditSuppressionErrorBody, update_audit_suppression_error_mapper
+from .update_authorizer_error import UpdateAuthorizerErrorBody, update_authorizer_error_mapper
+from .update_billing_group_error import UpdateBillingGroupErrorBody, update_billing_group_error_mapper
+from .update_ca_certificate2_error import UpdateCaCertificate2ErrorBody, update_ca_certificate2_error_mapper
+from .update_ca_certificate_error import UpdateCaCertificateErrorBody, update_ca_certificate_error_mapper
+from .update_certificate_error import UpdateCertificateErrorBody, update_certificate_error_mapper
+from .update_certificate_provider_error import (
+    UpdateCertificateProviderErrorBody,
+    update_certificate_provider_error_mapper,
+)
+from .update_command_error import UpdateCommandErrorBody, update_command_error_mapper
+from .update_custom_metric_error import UpdateCustomMetricErrorBody, update_custom_metric_error_mapper
+from .update_destination_error import UpdateDestinationErrorBody, update_destination_error_mapper
+from .update_dimension_error import UpdateDimensionErrorBody, update_dimension_error_mapper
+from .update_domain_configuration_error import (
+    UpdateDomainConfigurationErrorBody,
+    update_domain_configuration_error_mapper,
+)
+from .update_dynamic_thing_group_error import UpdateDynamicThingGroupErrorBody, update_dynamic_thing_group_error_mapper
+from .update_encryption_configuration_error import (
+    UpdateEncryptionConfigurationErrorBody,
+    update_encryption_configuration_error_mapper,
+)
+from .update_event_configuration_by_resource_types_error import (
+    UpdateEventConfigurationByResourceTypesErrorBody,
+    update_event_configuration_by_resource_types_error_mapper,
+)
+from .update_event_configurations_error import (
+    UpdateEventConfigurationsErrorBody,
+    update_event_configurations_error_mapper,
+)
+from .update_fleet_metric_error import UpdateFleetMetricErrorBody, update_fleet_metric_error_mapper
+from .update_fuota_task_error import UpdateFuotaTaskErrorBody, update_fuota_task_error_mapper
+from .update_indexing_configuration_error import (
+    UpdateIndexingConfigurationErrorBody,
+    update_indexing_configuration_error_mapper,
+)
+from .update_job_error import UpdateJobErrorBody, update_job_error_mapper
+from .update_job_execution_error import UpdateJobExecutionErrorBody, update_job_execution_error_mapper
+from .update_log_levels_by_resource_types_error import (
+    UpdateLogLevelsByResourceTypesErrorBody,
+    update_log_levels_by_resource_types_error_mapper,
+)
+from .update_metric_configuration_error import (
+    UpdateMetricConfigurationErrorBody,
+    update_metric_configuration_error_mapper,
+)
+from .update_mitigation_action_error import UpdateMitigationActionErrorBody, update_mitigation_action_error_mapper
+from .update_multicast_group_error import UpdateMulticastGroupErrorBody, update_multicast_group_error_mapper
+from .update_network_analyzer_configuration_error import (
+    UpdateNetworkAnalyzerConfigurationErrorBody,
+    update_network_analyzer_configuration_error_mapper,
+)
+from .update_package_configuration_error import (
+    UpdatePackageConfigurationErrorBody,
+    update_package_configuration_error_mapper,
+)
+from .update_package_error import UpdatePackageErrorBody, update_package_error_mapper
+from .update_package_version_error import UpdatePackageVersionErrorBody, update_package_version_error_mapper
+from .update_partner_account_error import UpdatePartnerAccountErrorBody, update_partner_account_error_mapper
+from .update_position_error import UpdatePositionErrorBody, update_position_error_mapper
+from .update_provisioning_template_error import (
+    UpdateProvisioningTemplateErrorBody,
+    update_provisioning_template_error_mapper,
+)
+from .update_resource_event_configuration_error import (
+    UpdateResourceEventConfigurationErrorBody,
+    update_resource_event_configuration_error_mapper,
+)
+from .update_resource_position_error import UpdateResourcePositionErrorBody, update_resource_position_error_mapper
+from .update_role_alias_error import UpdateRoleAliasErrorBody, update_role_alias_error_mapper
+from .update_scheduled_audit_error import UpdateScheduledAuditErrorBody, update_scheduled_audit_error_mapper
+from .update_security_profile_error import UpdateSecurityProfileErrorBody, update_security_profile_error_mapper
+from .update_stream_error import UpdateStreamErrorBody, update_stream_error_mapper
+from .update_suite_definition_error import UpdateSuiteDefinitionErrorBody, update_suite_definition_error_mapper
+from .update_thing_error import UpdateThingErrorBody, update_thing_error_mapper
+from .update_thing_group_error import UpdateThingGroupErrorBody, update_thing_group_error_mapper
+from .update_thing_groups_for_thing_error import (
+    UpdateThingGroupsForThingErrorBody,
+    update_thing_groups_for_thing_error_mapper,
+)
+from .update_thing_shadow_error import UpdateThingShadowErrorBody, update_thing_shadow_error_mapper
+from .update_thing_type_error import UpdateThingTypeErrorBody, update_thing_type_error_mapper
+from .update_topic_rule_destination_error import (
+    UpdateTopicRuleDestinationErrorBody,
+    update_topic_rule_destination_error_mapper,
+)
+from .update_wireless_device_error import UpdateWirelessDeviceErrorBody, update_wireless_device_error_mapper
+from .update_wireless_device_import_task_error import (
+    UpdateWirelessDeviceImportTaskErrorBody,
+    update_wireless_device_import_task_error_mapper,
+)
+from .update_wireless_gateway_error import UpdateWirelessGatewayErrorBody, update_wireless_gateway_error_mapper
+from .validate_security_profile_behaviors_error import (
+    ValidateSecurityProfileBehaviorsErrorBody,
+    validate_security_profile_behaviors_error_mapper,
+)
+
+__all__ = [
+    "AcceptCertificateTransferErrorBody",
+    "AddThingToBillingGroupErrorBody",
+    "AddThingToThingGroupErrorBody",
+    "AssociateAwsAccountWithPartnerAccountErrorBody",
+    "AssociateMulticastGroupWithFuotaTask2ErrorBody",
+    "AssociateMulticastGroupWithFuotaTaskErrorBody",
+    "AssociateSbomWithPackageVersionErrorBody",
+    "AssociateTargetsWithJobErrorBody",
+    "AssociateWirelessDeviceWithFuotaTask2ErrorBody",
+    "AssociateWirelessDeviceWithFuotaTaskErrorBody",
+    "AssociateWirelessDeviceWithMulticastGroup2ErrorBody",
+    "AssociateWirelessDeviceWithMulticastGroupErrorBody",
+    "AssociateWirelessDeviceWithThingErrorBody",
+    "AssociateWirelessGatewayWithCertificateErrorBody",
+    "AssociateWirelessGatewayWithThingErrorBody",
+    "AttachPolicyErrorBody",
+    "AttachPrincipalPolicyErrorBody",
+    "AttachSecurityProfileErrorBody",
+    "AttachThingPrincipal2ErrorBody",
+    "AttachThingPrincipalErrorBody",
+    "CancelAuditMitigationActionsTaskErrorBody",
+    "CancelAuditTaskErrorBody",
+    "CancelCertificateTransferErrorBody",
+    "CancelDetectMitigationActionsTaskErrorBody",
+    "CancelJobErrorBody",
+    "CancelJobExecutionErrorBody",
+    "CancelMulticastGroupSessionErrorBody",
+    "ClearDefaultAuthorizerErrorBody",
+    "CloseTunnelErrorBody",
+    "ConfirmTopicRuleDestinationErrorBody",
+    "CreateAuditSuppressionErrorBody",
+    "CreateAuthorizerErrorBody",
+    "CreateBillingGroupErrorBody",
+    "CreateCertificateFromCsrErrorBody",
+    "CreateCertificateProviderErrorBody",
+    "CreateCommandErrorBody",
+    "CreateCustomMetricErrorBody",
+    "CreateDeviceProfileErrorBody",
+    "CreateDimensionErrorBody",
+    "CreateDomainConfigurationErrorBody",
+    "CreateDynamicThingGroupErrorBody",
+    "CreateFleetMetricErrorBody",
+    "CreateFuotaTaskErrorBody",
+    "CreateJobErrorBody",
+    "CreateJobTemplateErrorBody",
+    "CreateKeysAndCertificateErrorBody",
+    "CreateMitigationActionErrorBody",
+    "CreateMulticastGroupErrorBody",
+    "CreateNetworkAnalyzerConfigurationErrorBody",
+    "CreateOtaUpdateErrorBody",
+    "CreatePackageErrorBody",
+    "CreatePackageVersionErrorBody",
+    "CreatePolicyErrorBody",
+    "CreatePolicyVersion2ErrorBody",
+    "CreatePolicyVersionErrorBody",
+    "CreateProvisioningClaimErrorBody",
+    "CreateProvisioningTemplateErrorBody",
+    "CreateProvisioningTemplateVersion2ErrorBody",
+    "CreateProvisioningTemplateVersionErrorBody",
+    "CreateRoleAliasErrorBody",
+    "CreateScheduledAuditErrorBody",
+    "CreateSecurityProfileErrorBody",
+    "CreateServiceProfileErrorBody",
+    "CreateStreamErrorBody",
+    "CreateSuiteDefinitionErrorBody",
+    "CreateThingErrorBody",
+    "CreateThingGroupErrorBody",
+    "CreateThingTypeErrorBody",
+    "CreateTopicRuleDestinationErrorBody",
+    "CreateTopicRuleErrorBody",
+    "CreateWirelessDeviceErrorBody",
+    "CreateWirelessGatewayErrorBody",
+    "CreateWirelessGatewayTaskDefinitionErrorBody",
+    "CreateWirelessGatewayTaskErrorBody",
+    "DeleteAccountAuditConfigurationErrorBody",
+    "DeleteAuditSuppressionErrorBody",
+    "DeleteAuthorizerErrorBody",
+    "DeleteBillingGroupErrorBody",
+    "DeleteCaCertificate2ErrorBody",
+    "DeleteCaCertificateErrorBody",
+    "DeleteCertificateErrorBody",
+    "DeleteCertificateProviderErrorBody",
+    "DeleteCommandErrorBody",
+    "DeleteCommandExecutionErrorBody",
+    "DeleteConnectionErrorBody",
+    "DeleteCustomMetricErrorBody",
+    "DeleteDestinationErrorBody",
+    "DeleteDeviceProfileErrorBody",
+    "DeleteDimensionErrorBody",
+    "DeleteDomainConfigurationErrorBody",
+    "DeleteDynamicThingGroupErrorBody",
+    "DeleteFleetMetricErrorBody",
+    "DeleteFuotaTaskErrorBody",
+    "DeleteJobErrorBody",
+    "DeleteJobExecutionErrorBody",
+    "DeleteJobTemplateErrorBody",
+    "DeleteMitigationActionErrorBody",
+    "DeleteMulticastGroupErrorBody",
+    "DeleteNetworkAnalyzerConfigurationErrorBody",
+    "DeleteOtaUpdateErrorBody",
+    "DeletePackageErrorBody",
+    "DeletePackageVersionErrorBody",
+    "DeletePolicyErrorBody",
+    "DeletePolicyVersion2ErrorBody",
+    "DeletePolicyVersionErrorBody",
+    "DeleteProvisioningTemplateErrorBody",
+    "DeleteProvisioningTemplateVersion2ErrorBody",
+    "DeleteProvisioningTemplateVersionErrorBody",
+    "DeleteQueuedMessagesErrorBody",
+    "DeleteRegistrationCodeErrorBody",
+    "DeleteRoleAliasErrorBody",
+    "DeleteScheduledAuditErrorBody",
+    "DeleteSecurityProfileErrorBody",
+    "DeleteServiceProfileErrorBody",
+    "DeleteStreamErrorBody",
+    "DeleteSuiteDefinitionErrorBody",
+    "DeleteThingErrorBody",
+    "DeleteThingGroupErrorBody",
+    "DeleteThingShadowErrorBody",
+    "DeleteThingTypeErrorBody",
+    "DeleteTopicRuleDestinationErrorBody",
+    "DeleteTopicRuleErrorBody",
+    "DeleteV2LoggingLevel2ErrorBody",
+    "DeleteV2LoggingLevelErrorBody",
+    "DeleteWirelessDeviceErrorBody",
+    "DeleteWirelessDeviceImportTaskErrorBody",
+    "DeleteWirelessGatewayErrorBody",
+    "DeleteWirelessGatewayTaskDefinitionErrorBody",
+    "DeleteWirelessGatewayTaskErrorBody",
+    "DeprecateThingTypeErrorBody",
+    "DeregisterWirelessDeviceErrorBody",
+    "DescribeAccountAuditConfigurationErrorBody",
+    "DescribeAuditFindingErrorBody",
+    "DescribeAuditMitigationActionsTaskErrorBody",
+    "DescribeAuditSuppressionErrorBody",
+    "DescribeAuditTaskErrorBody",
+    "DescribeAuthorizerErrorBody",
+    "DescribeBillingGroupErrorBody",
+    "DescribeCaCertificate2ErrorBody",
+    "DescribeCaCertificateErrorBody",
+    "DescribeCertificateErrorBody",
+    "DescribeCertificateProviderErrorBody",
+    "DescribeCustomMetricErrorBody",
+    "DescribeDefaultAuthorizerErrorBody",
+    "DescribeDetectMitigationActionsTaskErrorBody",
+    "DescribeDimensionErrorBody",
+    "DescribeDomainConfigurationErrorBody",
+    "DescribeEncryptionConfigurationErrorBody",
+    "DescribeEndpointErrorBody",
+    "DescribeEventConfigurationsErrorBody",
+    "DescribeFleetMetricErrorBody",
+    "DescribeIndexErrorBody",
+    "DescribeJobErrorBody",
+    "DescribeJobExecution2ErrorBody",
+    "DescribeJobExecutionErrorBody",
+    "DescribeJobTemplateErrorBody",
+    "DescribeManagedJobTemplateErrorBody",
+    "DescribeMitigationActionErrorBody",
+    "DescribeProvisioningTemplateErrorBody",
+    "DescribeProvisioningTemplateVersion2ErrorBody",
+    "DescribeProvisioningTemplateVersionErrorBody",
+    "DescribeRoleAliasErrorBody",
+    "DescribeScheduledAuditErrorBody",
+    "DescribeSecurityProfileErrorBody",
+    "DescribeStreamErrorBody",
+    "DescribeThingErrorBody",
+    "DescribeThingGroupErrorBody",
+    "DescribeThingRegistrationTaskErrorBody",
+    "DescribeThingTypeErrorBody",
+    "DescribeTunnelErrorBody",
+    "DetachPolicyErrorBody",
+    "DetachPrincipalPolicyErrorBody",
+    "DetachSecurityProfileErrorBody",
+    "DetachThingPrincipal2ErrorBody",
+    "DetachThingPrincipalErrorBody",
+    "DisableTopicRuleErrorBody",
+    "DisassociateAwsAccountFromPartnerAccountErrorBody",
+    "DisassociateMulticastGroupFromFuotaTaskErrorBody",
+    "DisassociateSbomFromPackageVersionErrorBody",
+    "DisassociateWirelessDeviceFromFuotaTaskErrorBody",
+    "DisassociateWirelessDeviceFromMulticastGroupErrorBody",
+    "DisassociateWirelessDeviceFromThingErrorBody",
+    "DisassociateWirelessGatewayFromCertificateErrorBody",
+    "DisassociateWirelessGatewayFromThingErrorBody",
+    "EnableTopicRuleErrorBody",
+    "GetBehaviorModelTrainingSummariesErrorBody",
+    "GetBucketsAggregationErrorBody",
+    "GetCardinalityErrorBody",
+    "GetCommandErrorBody",
+    "GetCommandExecutionErrorBody",
+    "GetConnectionErrorBody",
+    "GetDestinationErrorBody",
+    "GetDeviceProfileErrorBody",
+    "GetEffectivePoliciesErrorBody",
+    "GetEventConfigurationByResourceTypesErrorBody",
+    "GetFuotaTaskErrorBody",
+    "GetIndexingConfigurationErrorBody",
+    "GetJobDocumentErrorBody",
+    "GetLogLevelsByResourceTypesErrorBody",
+    "GetLoggingOptionsErrorBody",
+    "GetMetricConfigurationErrorBody",
+    "GetMetricsErrorBody",
+    "GetMulticastGroupErrorBody",
+    "GetMulticastGroupSessionErrorBody",
+    "GetNetworkAnalyzerConfigurationErrorBody",
+    "GetOtaUpdateErrorBody",
+    "GetPackageConfigurationErrorBody",
+    "GetPackageErrorBody",
+    "GetPackageVersionErrorBody",
+    "GetPartnerAccountErrorBody",
+    "GetPercentilesErrorBody",
+    "GetPolicyErrorBody",
+    "GetPolicyVersion2ErrorBody",
+    "GetPolicyVersionErrorBody",
+    "GetPositionConfigurationErrorBody",
+    "GetPositionErrorBody",
+    "GetPositionEstimateErrorBody",
+    "GetRegistrationCodeErrorBody",
+    "GetResourceEventConfigurationErrorBody",
+    "GetResourceLogLevelErrorBody",
+    "GetResourcePositionErrorBody",
+    "GetRetainedMessageErrorBody",
+    "GetServiceEndpointErrorBody",
+    "GetServiceProfileErrorBody",
+    "GetStatisticsErrorBody",
+    "GetSuiteDefinitionErrorBody",
+    "GetSuiteRunErrorBody",
+    "GetSuiteRunReportErrorBody",
+    "GetThingConnectivityDataErrorBody",
+    "GetThingShadowErrorBody",
+    "GetTopicRuleDestinationErrorBody",
+    "GetTopicRuleErrorBody",
+    "GetV2LoggingOptions2ErrorBody",
+    "GetV2LoggingOptionsErrorBody",
+    "GetWirelessDeviceErrorBody",
+    "GetWirelessDeviceImportTaskErrorBody",
+    "GetWirelessDeviceStatisticsErrorBody",
+    "GetWirelessGatewayCertificateErrorBody",
+    "GetWirelessGatewayErrorBody",
+    "GetWirelessGatewayFirmwareInformationErrorBody",
+    "GetWirelessGatewayStatisticsErrorBody",
+    "GetWirelessGatewayTaskDefinitionErrorBody",
+    "GetWirelessGatewayTaskErrorBody",
+    "ListActiveViolationsErrorBody",
+    "ListAttachedPoliciesErrorBody",
+    "ListAuditFindingsErrorBody",
+    "ListAuditMitigationActionsExecutionsErrorBody",
+    "ListAuditMitigationActionsTasksErrorBody",
+    "ListAuditSuppressionsErrorBody",
+    "ListAuditTasksErrorBody",
+    "ListAuthorizers2ErrorBody",
+    "ListAuthorizersErrorBody",
+    "ListBillingGroupsErrorBody",
+    "ListCaCertificatesErrorBody",
+    "ListCertificateProvidersErrorBody",
+    "ListCertificatesByCaErrorBody",
+    "ListCertificatesErrorBody",
+    "ListCommandExecutionsErrorBody",
+    "ListCommandsErrorBody",
+    "ListCustomMetrics2ErrorBody",
+    "ListCustomMetricsErrorBody",
+    "ListDetectMitigationActionsExecutionsErrorBody",
+    "ListDetectMitigationActionsTasksErrorBody",
+    "ListDeviceProfilesErrorBody",
+    "ListDevicesForWirelessDeviceImportTaskErrorBody",
+    "ListDimensionsErrorBody",
+    "ListDomainConfigurationsErrorBody",
+    "ListFleetMetrics2ErrorBody",
+    "ListFleetMetricsErrorBody",
+    "ListFuotaTasksErrorBody",
+    "ListIndicesErrorBody",
+    "ListJobExecutionsForJob2ErrorBody",
+    "ListJobExecutionsForJobErrorBody",
+    "ListJobExecutionsForThing2ErrorBody",
+    "ListJobExecutionsForThingErrorBody",
+    "ListJobTemplatesErrorBody",
+    "ListJobsErrorBody",
+    "ListManagedJobTemplatesErrorBody",
+    "ListMetricValuesErrorBody",
+    "ListMitigationActionsErrorBody",
+    "ListMulticastGroupsByFuotaTaskErrorBody",
+    "ListMulticastGroupsErrorBody",
+    "ListNamedShadowsForThingErrorBody",
+    "ListNetworkAnalyzerConfigurationsErrorBody",
+    "ListOtaUpdatesErrorBody",
+    "ListOutgoingCertificatesErrorBody",
+    "ListPackageVersionsErrorBody",
+    "ListPackagesErrorBody",
+    "ListPartnerAccountsErrorBody",
+    "ListPoliciesErrorBody",
+    "ListPolicyPrincipalsErrorBody",
+    "ListPolicyVersions2ErrorBody",
+    "ListPolicyVersionsErrorBody",
+    "ListPositionConfigurationsErrorBody",
+    "ListPrincipalPoliciesErrorBody",
+    "ListPrincipalThingsErrorBody",
+    "ListPrincipalThingsV2ErrorBody",
+    "ListProvisioningTemplateVersions2ErrorBody",
+    "ListProvisioningTemplateVersionsErrorBody",
+    "ListProvisioningTemplatesErrorBody",
+    "ListQueuedMessagesErrorBody",
+    "ListRelatedResourcesForAuditFindingErrorBody",
+    "ListRetainedMessagesErrorBody",
+    "ListRoleAliasesErrorBody",
+    "ListSbomValidationResultsErrorBody",
+    "ListScheduledAuditsErrorBody",
+    "ListSecurityProfilesErrorBody",
+    "ListSecurityProfilesForTargetErrorBody",
+    "ListServiceProfilesErrorBody",
+    "ListStreamsErrorBody",
+    "ListSubscriptionsErrorBody",
+    "ListSuiteDefinitionsErrorBody",
+    "ListSuiteRunsErrorBody",
+    "ListTagsForResourceAwsIoTTagsApiErrorBody",
+    "ListTagsForResourceAwsIoTTagsApiPostErrorBody",
+    "ListTagsForResourceErrorBody",
+    "ListTargetsForPolicyErrorBody",
+    "ListTargetsForSecurityProfileErrorBody",
+    "ListThingGroupsErrorBody",
+    "ListThingGroupsForThing2ErrorBody",
+    "ListThingGroupsForThingErrorBody",
+    "ListThingPrincipals2ErrorBody",
+    "ListThingPrincipalsErrorBody",
+    "ListThingPrincipalsV2ErrorBody",
+    "ListThingRegistrationTaskReportsErrorBody",
+    "ListThingRegistrationTasksErrorBody",
+    "ListThingTypesErrorBody",
+    "ListThingsErrorBody",
+    "ListThingsInBillingGroup2ErrorBody",
+    "ListThingsInBillingGroupErrorBody",
+    "ListThingsInThingGroup2ErrorBody",
+    "ListThingsInThingGroupErrorBody",
+    "ListTopicRuleDestinationsErrorBody",
+    "ListTopicRulesErrorBody",
+    "ListV2LoggingLevels2ErrorBody",
+    "ListV2LoggingLevelsErrorBody",
+    "ListViolationEventsErrorBody",
+    "ListWirelessDeviceImportTasks2ErrorBody",
+    "ListWirelessDeviceImportTasksErrorBody",
+    "ListWirelessDevicesErrorBody",
+    "ListWirelessGatewayTaskDefinitionsErrorBody",
+    "ListWirelessGatewaysErrorBody",
+    "OpenTunnelErrorBody",
+    "PublishErrorBody",
+    "PutPositionConfigurationErrorBody",
+    "PutResourceLogLevelErrorBody",
+    "PutVerificationStateOnViolationErrorBody",
+    "RegisterCaCertificate2ErrorBody",
+    "RegisterCaCertificateErrorBody",
+    "RegisterCertificate2ErrorBody",
+    "RegisterCertificateErrorBody",
+    "RegisterCertificateWithoutCa2ErrorBody",
+    "RegisterCertificateWithoutCaErrorBody",
+    "RegisterThingErrorBody",
+    "RejectCertificateTransferErrorBody",
+    "RemoveThingFromBillingGroupErrorBody",
+    "RemoveThingFromThingGroupErrorBody",
+    "ReplaceTopicRuleErrorBody",
+    "ResetAllResourceLogLevelsErrorBody",
+    "ResetResourceLogLevelErrorBody",
+    "RotateTunnelAccessTokenErrorBody",
+    "SearchIndexErrorBody",
+    "SendDataToMulticastGroupErrorBody",
+    "SendDataToWirelessDeviceErrorBody",
+    "SendDirectMessageErrorBody",
+    "SetDefaultAuthorizerErrorBody",
+    "SetDefaultPolicyVersion2ErrorBody",
+    "SetDefaultPolicyVersionErrorBody",
+    "SetLoggingOptionsErrorBody",
+    "SetV2LoggingLevel2ErrorBody",
+    "SetV2LoggingLevelErrorBody",
+    "SetV2LoggingOptions2ErrorBody",
+    "SetV2LoggingOptionsErrorBody",
+    "StartAuditMitigationActionsTaskErrorBody",
+    "StartBulkAssociateWirelessDeviceWithMulticastGroupErrorBody",
+    "StartBulkDisassociateWirelessDeviceFromMulticastGroupErrorBody",
+    "StartDetectMitigationActionsTaskErrorBody",
+    "StartFuotaTaskErrorBody",
+    "StartMulticastGroupSessionErrorBody",
+    "StartNextPendingJobExecutionErrorBody",
+    "StartOnDemandAuditTaskErrorBody",
+    "StartSingleWirelessDeviceImportTaskErrorBody",
+    "StartSuiteRunErrorBody",
+    "StartThingRegistrationTaskErrorBody",
+    "StartWirelessDeviceImportTaskErrorBody",
+    "StopSuiteRunErrorBody",
+    "StopThingRegistrationTaskErrorBody",
+    "TagResourceAwsIoTTagsApiErrorBody",
+    "TagResourceErrorBody",
+    "TestAuthorizationErrorBody",
+    "TestInvokeAuthorizerErrorBody",
+    "TestWirelessDeviceErrorBody",
+    "TransferCertificateErrorBody",
+    "UntagResource1ErrorBody",
+    "UntagResource2ErrorBody",
+    "UntagResourceErrorBody",
+    "UpdateAccountAuditConfigurationErrorBody",
+    "UpdateAuditSuppressionErrorBody",
+    "UpdateAuthorizerErrorBody",
+    "UpdateBillingGroupErrorBody",
+    "UpdateCaCertificate2ErrorBody",
+    "UpdateCaCertificateErrorBody",
+    "UpdateCertificateErrorBody",
+    "UpdateCertificateProviderErrorBody",
+    "UpdateCommandErrorBody",
+    "UpdateCustomMetricErrorBody",
+    "UpdateDestinationErrorBody",
+    "UpdateDimensionErrorBody",
+    "UpdateDomainConfigurationErrorBody",
+    "UpdateDynamicThingGroupErrorBody",
+    "UpdateEncryptionConfigurationErrorBody",
+    "UpdateEventConfigurationByResourceTypesErrorBody",
+    "UpdateEventConfigurationsErrorBody",
+    "UpdateFleetMetricErrorBody",
+    "UpdateFuotaTaskErrorBody",
+    "UpdateIndexingConfigurationErrorBody",
+    "UpdateJobErrorBody",
+    "UpdateJobExecutionErrorBody",
+    "UpdateLogLevelsByResourceTypesErrorBody",
+    "UpdateMetricConfigurationErrorBody",
+    "UpdateMitigationActionErrorBody",
+    "UpdateMulticastGroupErrorBody",
+    "UpdateNetworkAnalyzerConfigurationErrorBody",
+    "UpdatePackageConfigurationErrorBody",
+    "UpdatePackageErrorBody",
+    "UpdatePackageVersionErrorBody",
+    "UpdatePartnerAccountErrorBody",
+    "UpdatePositionErrorBody",
+    "UpdateProvisioningTemplateErrorBody",
+    "UpdateResourceEventConfigurationErrorBody",
+    "UpdateResourcePositionErrorBody",
+    "UpdateRoleAliasErrorBody",
+    "UpdateScheduledAuditErrorBody",
+    "UpdateSecurityProfileErrorBody",
+    "UpdateStreamErrorBody",
+    "UpdateSuiteDefinitionErrorBody",
+    "UpdateThingErrorBody",
+    "UpdateThingGroupErrorBody",
+    "UpdateThingGroupsForThingErrorBody",
+    "UpdateThingShadowErrorBody",
+    "UpdateThingTypeErrorBody",
+    "UpdateTopicRuleDestinationErrorBody",
+    "UpdateWirelessDeviceErrorBody",
+    "UpdateWirelessDeviceImportTaskErrorBody",
+    "UpdateWirelessGatewayErrorBody",
+    "ValidateSecurityProfileBehaviorsErrorBody",
+    "accept_certificate_transfer_error_mapper",
+    "add_thing_to_billing_group_error_mapper",
+    "add_thing_to_thing_group_error_mapper",
+    "associate_aws_account_with_partner_account_error_mapper",
+    "associate_multicast_group_with_fuota_task2_error_mapper",
+    "associate_multicast_group_with_fuota_task_error_mapper",
+    "associate_sbom_with_package_version_error_mapper",
+    "associate_targets_with_job_error_mapper",
+    "associate_wireless_device_with_fuota_task2_error_mapper",
+    "associate_wireless_device_with_fuota_task_error_mapper",
+    "associate_wireless_device_with_multicast_group2_error_mapper",
+    "associate_wireless_device_with_multicast_group_error_mapper",
+    "associate_wireless_device_with_thing_error_mapper",
+    "associate_wireless_gateway_with_certificate_error_mapper",
+    "associate_wireless_gateway_with_thing_error_mapper",
+    "attach_policy_error_mapper",
+    "attach_principal_policy_error_mapper",
+    "attach_security_profile_error_mapper",
+    "attach_thing_principal2_error_mapper",
+    "attach_thing_principal_error_mapper",
+    "cancel_audit_mitigation_actions_task_error_mapper",
+    "cancel_audit_task_error_mapper",
+    "cancel_certificate_transfer_error_mapper",
+    "cancel_detect_mitigation_actions_task_error_mapper",
+    "cancel_job_error_mapper",
+    "cancel_job_execution_error_mapper",
+    "cancel_multicast_group_session_error_mapper",
+    "clear_default_authorizer_error_mapper",
+    "close_tunnel_error_mapper",
+    "confirm_topic_rule_destination_error_mapper",
+    "create_audit_suppression_error_mapper",
+    "create_authorizer_error_mapper",
+    "create_billing_group_error_mapper",
+    "create_certificate_from_csr_error_mapper",
+    "create_certificate_provider_error_mapper",
+    "create_command_error_mapper",
+    "create_custom_metric_error_mapper",
+    "create_device_profile_error_mapper",
+    "create_dimension_error_mapper",
+    "create_domain_configuration_error_mapper",
+    "create_dynamic_thing_group_error_mapper",
+    "create_fleet_metric_error_mapper",
+    "create_fuota_task_error_mapper",
+    "create_job_error_mapper",
+    "create_job_template_error_mapper",
+    "create_keys_and_certificate_error_mapper",
+    "create_mitigation_action_error_mapper",
+    "create_multicast_group_error_mapper",
+    "create_network_analyzer_configuration_error_mapper",
+    "create_ota_update_error_mapper",
+    "create_package_error_mapper",
+    "create_package_version_error_mapper",
+    "create_policy_error_mapper",
+    "create_policy_version2_error_mapper",
+    "create_policy_version_error_mapper",
+    "create_provisioning_claim_error_mapper",
+    "create_provisioning_template_error_mapper",
+    "create_provisioning_template_version2_error_mapper",
+    "create_provisioning_template_version_error_mapper",
+    "create_role_alias_error_mapper",
+    "create_scheduled_audit_error_mapper",
+    "create_security_profile_error_mapper",
+    "create_service_profile_error_mapper",
+    "create_stream_error_mapper",
+    "create_suite_definition_error_mapper",
+    "create_thing_error_mapper",
+    "create_thing_group_error_mapper",
+    "create_thing_type_error_mapper",
+    "create_topic_rule_destination_error_mapper",
+    "create_topic_rule_error_mapper",
+    "create_wireless_device_error_mapper",
+    "create_wireless_gateway_error_mapper",
+    "create_wireless_gateway_task_definition_error_mapper",
+    "create_wireless_gateway_task_error_mapper",
+    "delete_account_audit_configuration_error_mapper",
+    "delete_audit_suppression_error_mapper",
+    "delete_authorizer_error_mapper",
+    "delete_billing_group_error_mapper",
+    "delete_ca_certificate2_error_mapper",
+    "delete_ca_certificate_error_mapper",
+    "delete_certificate_error_mapper",
+    "delete_certificate_provider_error_mapper",
+    "delete_command_error_mapper",
+    "delete_command_execution_error_mapper",
+    "delete_connection_error_mapper",
+    "delete_custom_metric_error_mapper",
+    "delete_destination_error_mapper",
+    "delete_device_profile_error_mapper",
+    "delete_dimension_error_mapper",
+    "delete_domain_configuration_error_mapper",
+    "delete_dynamic_thing_group_error_mapper",
+    "delete_fleet_metric_error_mapper",
+    "delete_fuota_task_error_mapper",
+    "delete_job_error_mapper",
+    "delete_job_execution_error_mapper",
+    "delete_job_template_error_mapper",
+    "delete_mitigation_action_error_mapper",
+    "delete_multicast_group_error_mapper",
+    "delete_network_analyzer_configuration_error_mapper",
+    "delete_ota_update_error_mapper",
+    "delete_package_error_mapper",
+    "delete_package_version_error_mapper",
+    "delete_policy_error_mapper",
+    "delete_policy_version2_error_mapper",
+    "delete_policy_version_error_mapper",
+    "delete_provisioning_template_error_mapper",
+    "delete_provisioning_template_version2_error_mapper",
+    "delete_provisioning_template_version_error_mapper",
+    "delete_queued_messages_error_mapper",
+    "delete_registration_code_error_mapper",
+    "delete_role_alias_error_mapper",
+    "delete_scheduled_audit_error_mapper",
+    "delete_security_profile_error_mapper",
+    "delete_service_profile_error_mapper",
+    "delete_stream_error_mapper",
+    "delete_suite_definition_error_mapper",
+    "delete_thing_error_mapper",
+    "delete_thing_group_error_mapper",
+    "delete_thing_shadow_error_mapper",
+    "delete_thing_type_error_mapper",
+    "delete_topic_rule_destination_error_mapper",
+    "delete_topic_rule_error_mapper",
+    "delete_v2_logging_level2_error_mapper",
+    "delete_v2_logging_level_error_mapper",
+    "delete_wireless_device_error_mapper",
+    "delete_wireless_device_import_task_error_mapper",
+    "delete_wireless_gateway_error_mapper",
+    "delete_wireless_gateway_task_definition_error_mapper",
+    "delete_wireless_gateway_task_error_mapper",
+    "deprecate_thing_type_error_mapper",
+    "deregister_wireless_device_error_mapper",
+    "describe_account_audit_configuration_error_mapper",
+    "describe_audit_finding_error_mapper",
+    "describe_audit_mitigation_actions_task_error_mapper",
+    "describe_audit_suppression_error_mapper",
+    "describe_audit_task_error_mapper",
+    "describe_authorizer_error_mapper",
+    "describe_billing_group_error_mapper",
+    "describe_ca_certificate2_error_mapper",
+    "describe_ca_certificate_error_mapper",
+    "describe_certificate_error_mapper",
+    "describe_certificate_provider_error_mapper",
+    "describe_custom_metric_error_mapper",
+    "describe_default_authorizer_error_mapper",
+    "describe_detect_mitigation_actions_task_error_mapper",
+    "describe_dimension_error_mapper",
+    "describe_domain_configuration_error_mapper",
+    "describe_encryption_configuration_error_mapper",
+    "describe_endpoint_error_mapper",
+    "describe_event_configurations_error_mapper",
+    "describe_fleet_metric_error_mapper",
+    "describe_index_error_mapper",
+    "describe_job_error_mapper",
+    "describe_job_execution2_error_mapper",
+    "describe_job_execution_error_mapper",
+    "describe_job_template_error_mapper",
+    "describe_managed_job_template_error_mapper",
+    "describe_mitigation_action_error_mapper",
+    "describe_provisioning_template_error_mapper",
+    "describe_provisioning_template_version2_error_mapper",
+    "describe_provisioning_template_version_error_mapper",
+    "describe_role_alias_error_mapper",
+    "describe_scheduled_audit_error_mapper",
+    "describe_security_profile_error_mapper",
+    "describe_stream_error_mapper",
+    "describe_thing_error_mapper",
+    "describe_thing_group_error_mapper",
+    "describe_thing_registration_task_error_mapper",
+    "describe_thing_type_error_mapper",
+    "describe_tunnel_error_mapper",
+    "detach_policy_error_mapper",
+    "detach_principal_policy_error_mapper",
+    "detach_security_profile_error_mapper",
+    "detach_thing_principal2_error_mapper",
+    "detach_thing_principal_error_mapper",
+    "disable_topic_rule_error_mapper",
+    "disassociate_aws_account_from_partner_account_error_mapper",
+    "disassociate_multicast_group_from_fuota_task_error_mapper",
+    "disassociate_sbom_from_package_version_error_mapper",
+    "disassociate_wireless_device_from_fuota_task_error_mapper",
+    "disassociate_wireless_device_from_multicast_group_error_mapper",
+    "disassociate_wireless_device_from_thing_error_mapper",
+    "disassociate_wireless_gateway_from_certificate_error_mapper",
+    "disassociate_wireless_gateway_from_thing_error_mapper",
+    "enable_topic_rule_error_mapper",
+    "get_behavior_model_training_summaries_error_mapper",
+    "get_buckets_aggregation_error_mapper",
+    "get_cardinality_error_mapper",
+    "get_command_error_mapper",
+    "get_command_execution_error_mapper",
+    "get_connection_error_mapper",
+    "get_destination_error_mapper",
+    "get_device_profile_error_mapper",
+    "get_effective_policies_error_mapper",
+    "get_event_configuration_by_resource_types_error_mapper",
+    "get_fuota_task_error_mapper",
+    "get_indexing_configuration_error_mapper",
+    "get_job_document_error_mapper",
+    "get_log_levels_by_resource_types_error_mapper",
+    "get_logging_options_error_mapper",
+    "get_metric_configuration_error_mapper",
+    "get_metrics_error_mapper",
+    "get_multicast_group_error_mapper",
+    "get_multicast_group_session_error_mapper",
+    "get_network_analyzer_configuration_error_mapper",
+    "get_ota_update_error_mapper",
+    "get_package_configuration_error_mapper",
+    "get_package_error_mapper",
+    "get_package_version_error_mapper",
+    "get_partner_account_error_mapper",
+    "get_percentiles_error_mapper",
+    "get_policy_error_mapper",
+    "get_policy_version2_error_mapper",
+    "get_policy_version_error_mapper",
+    "get_position_configuration_error_mapper",
+    "get_position_error_mapper",
+    "get_position_estimate_error_mapper",
+    "get_registration_code_error_mapper",
+    "get_resource_event_configuration_error_mapper",
+    "get_resource_log_level_error_mapper",
+    "get_resource_position_error_mapper",
+    "get_retained_message_error_mapper",
+    "get_service_endpoint_error_mapper",
+    "get_service_profile_error_mapper",
+    "get_statistics_error_mapper",
+    "get_suite_definition_error_mapper",
+    "get_suite_run_error_mapper",
+    "get_suite_run_report_error_mapper",
+    "get_thing_connectivity_data_error_mapper",
+    "get_thing_shadow_error_mapper",
+    "get_topic_rule_destination_error_mapper",
+    "get_topic_rule_error_mapper",
+    "get_v2_logging_options2_error_mapper",
+    "get_v2_logging_options_error_mapper",
+    "get_wireless_device_error_mapper",
+    "get_wireless_device_import_task_error_mapper",
+    "get_wireless_device_statistics_error_mapper",
+    "get_wireless_gateway_certificate_error_mapper",
+    "get_wireless_gateway_error_mapper",
+    "get_wireless_gateway_firmware_information_error_mapper",
+    "get_wireless_gateway_statistics_error_mapper",
+    "get_wireless_gateway_task_definition_error_mapper",
+    "get_wireless_gateway_task_error_mapper",
+    "list_active_violations_error_mapper",
+    "list_attached_policies_error_mapper",
+    "list_audit_findings_error_mapper",
+    "list_audit_mitigation_actions_executions_error_mapper",
+    "list_audit_mitigation_actions_tasks_error_mapper",
+    "list_audit_suppressions_error_mapper",
+    "list_audit_tasks_error_mapper",
+    "list_authorizers2_error_mapper",
+    "list_authorizers_error_mapper",
+    "list_billing_groups_error_mapper",
+    "list_ca_certificates_error_mapper",
+    "list_certificate_providers_error_mapper",
+    "list_certificates_by_ca_error_mapper",
+    "list_certificates_error_mapper",
+    "list_command_executions_error_mapper",
+    "list_commands_error_mapper",
+    "list_custom_metrics2_error_mapper",
+    "list_custom_metrics_error_mapper",
+    "list_detect_mitigation_actions_executions_error_mapper",
+    "list_detect_mitigation_actions_tasks_error_mapper",
+    "list_device_profiles_error_mapper",
+    "list_devices_for_wireless_device_import_task_error_mapper",
+    "list_dimensions_error_mapper",
+    "list_domain_configurations_error_mapper",
+    "list_fleet_metrics2_error_mapper",
+    "list_fleet_metrics_error_mapper",
+    "list_fuota_tasks_error_mapper",
+    "list_indices_error_mapper",
+    "list_job_executions_for_job2_error_mapper",
+    "list_job_executions_for_job_error_mapper",
+    "list_job_executions_for_thing2_error_mapper",
+    "list_job_executions_for_thing_error_mapper",
+    "list_job_templates_error_mapper",
+    "list_jobs_error_mapper",
+    "list_managed_job_templates_error_mapper",
+    "list_metric_values_error_mapper",
+    "list_mitigation_actions_error_mapper",
+    "list_multicast_groups_by_fuota_task_error_mapper",
+    "list_multicast_groups_error_mapper",
+    "list_named_shadows_for_thing_error_mapper",
+    "list_network_analyzer_configurations_error_mapper",
+    "list_ota_updates_error_mapper",
+    "list_outgoing_certificates_error_mapper",
+    "list_package_versions_error_mapper",
+    "list_packages_error_mapper",
+    "list_partner_accounts_error_mapper",
+    "list_policies_error_mapper",
+    "list_policy_principals_error_mapper",
+    "list_policy_versions2_error_mapper",
+    "list_policy_versions_error_mapper",
+    "list_position_configurations_error_mapper",
+    "list_principal_policies_error_mapper",
+    "list_principal_things_error_mapper",
+    "list_principal_things_v2_error_mapper",
+    "list_provisioning_template_versions2_error_mapper",
+    "list_provisioning_template_versions_error_mapper",
+    "list_provisioning_templates_error_mapper",
+    "list_queued_messages_error_mapper",
+    "list_related_resources_for_audit_finding_error_mapper",
+    "list_retained_messages_error_mapper",
+    "list_role_aliases_error_mapper",
+    "list_sbom_validation_results_error_mapper",
+    "list_scheduled_audits_error_mapper",
+    "list_security_profiles_error_mapper",
+    "list_security_profiles_for_target_error_mapper",
+    "list_service_profiles_error_mapper",
+    "list_streams_error_mapper",
+    "list_subscriptions_error_mapper",
+    "list_suite_definitions_error_mapper",
+    "list_suite_runs_error_mapper",
+    "list_tags_for_resource_aws_io_t_tags_api_error_mapper",
+    "list_tags_for_resource_aws_io_t_tags_api_post_error_mapper",
+    "list_tags_for_resource_error_mapper",
+    "list_targets_for_policy_error_mapper",
+    "list_targets_for_security_profile_error_mapper",
+    "list_thing_groups_error_mapper",
+    "list_thing_groups_for_thing2_error_mapper",
+    "list_thing_groups_for_thing_error_mapper",
+    "list_thing_principals2_error_mapper",
+    "list_thing_principals_error_mapper",
+    "list_thing_principals_v2_error_mapper",
+    "list_thing_registration_task_reports_error_mapper",
+    "list_thing_registration_tasks_error_mapper",
+    "list_thing_types_error_mapper",
+    "list_things_error_mapper",
+    "list_things_in_billing_group2_error_mapper",
+    "list_things_in_billing_group_error_mapper",
+    "list_things_in_thing_group2_error_mapper",
+    "list_things_in_thing_group_error_mapper",
+    "list_topic_rule_destinations_error_mapper",
+    "list_topic_rules_error_mapper",
+    "list_v2_logging_levels2_error_mapper",
+    "list_v2_logging_levels_error_mapper",
+    "list_violation_events_error_mapper",
+    "list_wireless_device_import_tasks2_error_mapper",
+    "list_wireless_device_import_tasks_error_mapper",
+    "list_wireless_devices_error_mapper",
+    "list_wireless_gateway_task_definitions_error_mapper",
+    "list_wireless_gateways_error_mapper",
+    "open_tunnel_error_mapper",
+    "publish_error_mapper",
+    "put_position_configuration_error_mapper",
+    "put_resource_log_level_error_mapper",
+    "put_verification_state_on_violation_error_mapper",
+    "register_ca_certificate2_error_mapper",
+    "register_ca_certificate_error_mapper",
+    "register_certificate2_error_mapper",
+    "register_certificate_error_mapper",
+    "register_certificate_without_ca2_error_mapper",
+    "register_certificate_without_ca_error_mapper",
+    "register_thing_error_mapper",
+    "reject_certificate_transfer_error_mapper",
+    "remove_thing_from_billing_group_error_mapper",
+    "remove_thing_from_thing_group_error_mapper",
+    "replace_topic_rule_error_mapper",
+    "reset_all_resource_log_levels_error_mapper",
+    "reset_resource_log_level_error_mapper",
+    "rotate_tunnel_access_token_error_mapper",
+    "search_index_error_mapper",
+    "send_data_to_multicast_group_error_mapper",
+    "send_data_to_wireless_device_error_mapper",
+    "send_direct_message_error_mapper",
+    "set_default_authorizer_error_mapper",
+    "set_default_policy_version2_error_mapper",
+    "set_default_policy_version_error_mapper",
+    "set_logging_options_error_mapper",
+    "set_v2_logging_level2_error_mapper",
+    "set_v2_logging_level_error_mapper",
+    "set_v2_logging_options2_error_mapper",
+    "set_v2_logging_options_error_mapper",
+    "start_audit_mitigation_actions_task_error_mapper",
+    "start_bulk_associate_wireless_device_with_multicast_group_error_mapper",
+    "start_bulk_disassociate_wireless_device_from_multicast_group_error_mapper",
+    "start_detect_mitigation_actions_task_error_mapper",
+    "start_fuota_task_error_mapper",
+    "start_multicast_group_session_error_mapper",
+    "start_next_pending_job_execution_error_mapper",
+    "start_on_demand_audit_task_error_mapper",
+    "start_single_wireless_device_import_task_error_mapper",
+    "start_suite_run_error_mapper",
+    "start_thing_registration_task_error_mapper",
+    "start_wireless_device_import_task_error_mapper",
+    "stop_suite_run_error_mapper",
+    "stop_thing_registration_task_error_mapper",
+    "tag_resource_aws_io_t_tags_api_error_mapper",
+    "tag_resource_error_mapper",
+    "test_authorization_error_mapper",
+    "test_invoke_authorizer_error_mapper",
+    "test_wireless_device_error_mapper",
+    "transfer_certificate_error_mapper",
+    "untag_resource1_error_mapper",
+    "untag_resource2_error_mapper",
+    "untag_resource_error_mapper",
+    "update_account_audit_configuration_error_mapper",
+    "update_audit_suppression_error_mapper",
+    "update_authorizer_error_mapper",
+    "update_billing_group_error_mapper",
+    "update_ca_certificate2_error_mapper",
+    "update_ca_certificate_error_mapper",
+    "update_certificate_error_mapper",
+    "update_certificate_provider_error_mapper",
+    "update_command_error_mapper",
+    "update_custom_metric_error_mapper",
+    "update_destination_error_mapper",
+    "update_dimension_error_mapper",
+    "update_domain_configuration_error_mapper",
+    "update_dynamic_thing_group_error_mapper",
+    "update_encryption_configuration_error_mapper",
+    "update_event_configuration_by_resource_types_error_mapper",
+    "update_event_configurations_error_mapper",
+    "update_fleet_metric_error_mapper",
+    "update_fuota_task_error_mapper",
+    "update_indexing_configuration_error_mapper",
+    "update_job_error_mapper",
+    "update_job_execution_error_mapper",
+    "update_log_levels_by_resource_types_error_mapper",
+    "update_metric_configuration_error_mapper",
+    "update_mitigation_action_error_mapper",
+    "update_multicast_group_error_mapper",
+    "update_network_analyzer_configuration_error_mapper",
+    "update_package_configuration_error_mapper",
+    "update_package_error_mapper",
+    "update_package_version_error_mapper",
+    "update_partner_account_error_mapper",
+    "update_position_error_mapper",
+    "update_provisioning_template_error_mapper",
+    "update_resource_event_configuration_error_mapper",
+    "update_resource_position_error_mapper",
+    "update_role_alias_error_mapper",
+    "update_scheduled_audit_error_mapper",
+    "update_security_profile_error_mapper",
+    "update_stream_error_mapper",
+    "update_suite_definition_error_mapper",
+    "update_thing_error_mapper",
+    "update_thing_group_error_mapper",
+    "update_thing_groups_for_thing_error_mapper",
+    "update_thing_shadow_error_mapper",
+    "update_thing_type_error_mapper",
+    "update_topic_rule_destination_error_mapper",
+    "update_wireless_device_error_mapper",
+    "update_wireless_device_import_task_error_mapper",
+    "update_wireless_gateway_error_mapper",
+    "validate_security_profile_behaviors_error_mapper",
+]

@@ -1,0 +1,16 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class Fec(str, Enum):
+    """Whether forward error correction is enabled."""
+
+    ROSE = "ROSE"
+    NONE = "NONE"
+
+    __str__ = str.__str__
+
+
+FecOrStr: TypeAlias = Annotated[Fec | str, open_enum_validator(Fec)]

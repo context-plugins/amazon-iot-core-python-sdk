@@ -1,0 +1,22 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class TargetSelectionOtaUpdatesRequest(str, Enum):
+    """Specifies whether the update will continue to run (CONTINUOUS), or will be complete after all the things
+    specified as targets have completed the update (SNAPSHOT). If continuous, the update may also be run on a thing when
+    a change is detected in a target. For example, an update will run on a thing when the thing is added to a target
+    group, even after the update was completed by all things originally in the group. Valid values: CONTINUOUS |
+    SNAPSHOT."""
+
+    CONTINUOUS = "CONTINUOUS"
+    SNAPSHOT = "SNAPSHOT"
+
+    __str__ = str.__str__
+
+
+TargetSelectionOtaUpdatesRequestOrStr: TypeAlias = Annotated[
+    TargetSelectionOtaUpdatesRequest | str, open_enum_validator(TargetSelectionOtaUpdatesRequest)
+]
